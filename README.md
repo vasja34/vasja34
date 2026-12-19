@@ -15,7 +15,6 @@ Here are some ideas to get you started:
 
 ## while !(succeed = try())
 
-## Languages and Tools
 <div>
   <img src="icons/matlab-original.svg" title="Matlab" alt="Matlab" width="60" height="60"/> 
   <img src="icons/python-original-wordmark.svg" title="Python" alt="Python" width="60" height="60"/> 
@@ -30,7 +29,7 @@ Here are some ideas to get you started:
   <img src="icons/vscode-original-wordmark.svg" title="VSCode" alt="VSCode" width="60" height="60"/> 
 </div>
 
-## I like to visualize numbers and concepts... 
+## Numbers and Concepts
 <div id="header" align="center">
   <img src="https://media.giphy.com/media/ko7twHhomhk8E/giphy.gif" width="480" height="270" frameBorder="0" class="giphy-embed" allowFullScreen>
   <img src="https://media.giphy.com/media/xT9Igzn9iOlDAaNtUA/giphy.gif" width="270" height="270" frameBorder="0" class="giphy-embed" allowFullScreen>
