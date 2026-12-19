@@ -13,44 +13,10 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<h1 align="center">Hi there 👋, I'm Vadim!</h1>
-
-## Personal Details
-
-
-*I'm a resourceful professional with more than 10 years of experience and a solid background in Applied Math, Statistics, High-Performance Computing, Signal Processing, Machine Learning, Data Science, Data Visualization, System Design, Extensive Simulations, Analysis and Troubleshooting.*
-
 - ***My Slogan: while !(succeed = try())***
 
 - **My Core Expertise**: Signal & Image Processing, Applied Math, Statistics, Machine Learning, AI, Data Mining, Global Optimizations, Code Acceleration, Matlab Compiler, Real-Time Simulations, 
 Many-Objective Optimizations, Evolutionary Programming, Self-Programmable Neural Networks
-
-- **My Favorite Frameworks and Libraries**: NumPy, SciPy, Pandas, Scikit-learn, Matplotlib, Seaborn, XGBoost, LightGBM, CatBoost, Qt6, PySimpleGUI, gbm, RandomForest, Weka, GMDH-NN, JAMA, Weka, jMetal, ECJ, Opt4J, etc.
-
-- **My Favorite Computer Languages**: MATLAB, Python, R, Julia 
-
-- I’m interested in open and reproducible science, scientific visualization, and computer graphics.
-
-- My hobby is Books, Art, Literature, Poetry, Philosophy, and Theater.
-
-- I speak, read and write in Hebrew, English, and Russian
-
-              
-
-## Some of My Works
-
-| Name                  | Description                                            |
-| ----------------------|------------------------------------------------------- |
-| _[Chat-Rooms-Project](https://github.com/vasja34/Chat-Rooms-Project)_          | Chat Rooms is an asynchronous TCP/IP app based on the PySimpleGUI framework           |
-| _[Python-Visualization](https://github.com/vasja34/Python-Visualization)_      | A Python Visualization Tutorials & Demos: Matplotlib, Seaborn, Bokeh   |
-| _[Python-Roadmap](https://github.com/vasja34/Python-Roadmap)_                  | The Best Python frameworks, libraries, software and resources     |
-| _[Stopwatch-Demo](https://github.com/vasja34/Stopwatch-Demo)_                  | The simple application of stopwatch with lap button     |
-| _[YouTube-Downloader](https://github.com/vasja34/YouTube-Downloader)_          | YouTube Video Downloader.                                                                 | 
-| _[Scikit-Notebooks](https://github.com/vasja34/Scikit-Notebooks)_              | An overview of how to use scikit-learn                       |
-<!--| _[Python-in-Science-and-Engineering](https://github.com/vasja34/Python-in-Science-and-Engineering)_                    | A collection of examples of using python in the kinds of scientific and engineering computations                     |
- | _[Local2Internet](https://github.com/KasRoudra/Local2Internet)_                | Expose locally hosted website into all over internet.           |  -->
-
-
 
 ## Languages and Tools
 <div>
