@@ -13,10 +13,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- ***My Slogan: while !(succeed = try())***
-
-- **My Core Expertise**: Signal & Image Processing, Applied Math, Statistics, Machine Learning, AI, Data Mining, Global Optimizations, Code Acceleration, Matlab Compiler, Real-Time Simulations, 
-Many-Objective Optimizations, Evolutionary Programming, Self-Programmable Neural Networks
+## while !(succeed = try())
 
 ## Languages and Tools
 <div>
