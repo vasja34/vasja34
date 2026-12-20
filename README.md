@@ -21,6 +21,7 @@ Here are some ideas to get you started:
   <img src="icons/r-original.svg" title="R" alt="R" width="60" height="60"/> 
   <img src="icons/julia-original-wordmark.svg" title="Julia" alt="Julia" width="60" height="60"/> 
   <img src="icons/java-original-wordmark.svg" title="Java" alt="Java" width="60" height="60"/> 
+  <img src="icons/rust-original.svg" title="Rust" alt="Rust" width="60" height="60"/>
   <!--&nbsp;-->
 </div>
 
