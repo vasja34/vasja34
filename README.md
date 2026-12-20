@@ -23,6 +23,7 @@ Here are some ideas to get you started:
   <img src="icons/java-original-wordmark.svg" title="Java" alt="Java" width="60" height="60"/> 
   <img src="icons/rust.svg" title="Rust" alt="Rust" width="60" height="60"/>
   <img src="icons/typescript.svg" title="Typescript" alt="Typescript" width="60" height="60"/>
+  <img src="icons/LEAN-512.png" title="Lean" alt="Lean" width="60" height="60"/>
   <!--&nbsp;-->
 </div>
 
