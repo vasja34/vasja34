@@ -18,15 +18,11 @@ Here are some ideas to get you started:
 <div>
   <img src="icons/matlab-original.svg" title="Matlab" alt="Matlab" width="60" height="60"/> 
   <img src="icons/python-original-wordmark.svg" title="Python" alt="Python" width="60" height="60"/> 
-  <img src="icons/pandas-original-wordmark.svg" title="Pandas" alt="Pandas" width="60" height="60"/> 
   <img src="icons/Scikit_learn_small.png" title="Scikit_learn" alt="Scikit_learn" width="112" height="60"/> 
   <img src="icons/r-original.svg" title="R" alt="R" width="60" height="60"/> 
   <img src="icons/julia-original-wordmark.svg" title="Julia" alt="Julia" width="60" height="60"/> 
-  <img src="icons/jupyter-original-wordmark.svg" title="Jupyter" alt="Jupyter" width="60" height="60"/> 
-  <img src="icons/java-original-wordmark.svg" title="Java" alt="Java" width="60" height="60"/> <!--&nbsp;-->
-  <img src="icons/sqlite-original-wordmark.svg" title="sqlite" alt="sqlite" width="60" height="60"/> 
-  <img src="icons/qt-original.svg" title="Qt6" alt="Qt6" width="60" height="60"/> 
-  <img src="icons/vscode-original-wordmark.svg" title="VSCode" alt="VSCode" width="60" height="60"/> 
+  <img src="icons/java-original-wordmark.svg" title="Java" alt="Java" width="60" height="60"/> 
+  <!--&nbsp;-->
 </div>
 
 ## Numbers and Concepts
