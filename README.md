@@ -27,12 +27,6 @@ Here are some ideas to get you started:
   <!--&nbsp;-->
 </div>
 
-## Numbers and Concepts
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/ko7twHhomhk8E/giphy.gif" width="480" height="270" frameBorder="0" class="giphy-embed" allowFullScreen>
-  <img src="https://media.giphy.com/media/xT9Igzn9iOlDAaNtUA/giphy.gif" width="270" height="270" frameBorder="0" class="giphy-embed" allowFullScreen>
-</div>
-
 ## Useful Links
 
 - **[Machine learning recipes](https://github.com/rougier/ML-Recipes)** Self-contained machine learning Python recipes. 
